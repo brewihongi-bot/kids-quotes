@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Kids Quotes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 class="header__title">Kids Quotes</h1>
+    </header>
+
+    <main class="feed" id="feed" aria-live="polite">
+      <div class="feed__empty" id="empty-state">
+        <p class="feed__empty-text">No quotes yet</p>
+        <p class="feed__empty-hint">Capture something sweet they said.</p>
+      </div>
+    </main>
+
+    <footer class="composer">
+      <div class="composer__inner">
+        <textarea
+          id="quote-input"
+          class="composer__input"
+          placeholder="What did they say?"
+          rows="1"
+          aria-label="Quote text"
+        ></textarea>
+
+        <div class="composer__actions">
+          <div class="segmented-control" role="tablist" aria-label="Select kid">
+            <button
+              type="button"
+              class="segmented-control__option segmented-control__option--active"
+              data-kid="Rowan"
+              role="tab"
+              aria-selected="true"
+            >Rowan</button>
+            <button
+              type="button"
+              class="segmented-control__option"
+              data-kid="Kash"
+              role="tab"
+              aria-selected="false"
+            >Kash</button>
+          </div>
+
+          <button type="button" class="btn-save" id="save-btn">Save</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
